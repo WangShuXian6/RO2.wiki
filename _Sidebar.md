@@ -15,7 +15,7 @@
     * [巫师 Enchanter](https://web.archive.org/web/20071014002833/http://www.ro2x.com/ro2_library/ro2_enchanter.html)
     * [小丑 Clown](https://web.archive.org/web/20071014002833/http://www.ro2x.com/ro2_library/ro2_clown.html)
 
-* [半精灵 Ellr](https://web.archive.org/web/20071014002833/http://www.ro2x.com/ro2_library/ro2_ellr.html)
+* [半精灵 Ellr](https://github.com/WangShuXian6/RO2/wiki/%E5%8D%8A%E7%B2%BE%E7%81%B5-Ellr)
 * [死灵 Dimago](https://web.archive.org/web/20071011050627/http://ro2x.com/ro2_library/ro2_dimago.html)
 
 ## Communication
