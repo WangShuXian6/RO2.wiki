@@ -1,10 +1,3 @@
-## Getting Started
-
-* [首页](https://github.com/WangShuXian6/RO2/wiki)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
 ## 种族
 
 * [人类 Norman](https://github.com/WangShuXian6/RO2/wiki/%E4%BA%BA%E7%B1%BB-Norman)
@@ -17,14 +10,3 @@
 
 * [半精灵 Ellr](https://github.com/WangShuXian6/RO2/wiki/%E5%8D%8A%E7%B2%BE%E7%81%B5-Ellr)
 * [死灵 Dimago](https://web.archive.org/web/20071011050627/http://ro2x.com/ro2_library/ro2_dimago.html)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
